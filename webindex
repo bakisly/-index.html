@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Virtual Valley - Recruitment BIOS</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="screen">
+  <div class="boot-text">
+    <p>Virtual Valley Systems BIOS v2.4</p>
+    <p>Initializing recruitment module...</p>
+    <p class="blink">_</p>
+  </div>
+
+  <div class="form-container">
+    <h2>JOB APPLICATION TERMINAL</h2>
+
+    <form id="applyForm">
+      <input type="text" name="name" placeholder="Full Name" required>
+      <input type="email" name="email" placeholder="Email Address" required>
+      <textarea name="message" placeholder="Why do you want to join?" required></textarea>
+
+      <label>Upload CV:</label>
+      <input type="file" name="cv" required>
+
+      <button type="submit">SEND APPLICATION</button>
+    </form>
+
+    <p id="status"></p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
